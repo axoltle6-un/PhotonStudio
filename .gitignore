@@ -1,20 +1,42 @@
-```gitignore
-# Compiled and build artifacts
-*.css.map
-*.js.map
-*.min.css
-*.min.js
+```
 # Dependencies
 node_modules/
+
+# Editors
+.vscode/
+
+# Build artifacts
+dist/
+build/
+target/
+
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
 ```

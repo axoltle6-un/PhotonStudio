@@ -1,0 +1,87 @@
+/* Photon Studio Design Tokens - Matching MEGA_PROMPT.md spec */
+:root {
+    /* Core Colors */
+    --color-accent: #0A84FF;
+    --color-accent-hover: #0066CC;
+    --color-accent-active: #0052A3;
+    
+    /* Surfaces - Dark Theme (default) */
+    --surface-bg: #121212;
+    --surface-elevated: #1E1E1E;
+    --surface-elevated-2: #252525;
+    --surface-hover: #2D2D2D;
+    --surface-active: #383838;
+    
+    /* Borders */
+    --border-color: rgba(255, 255, 255, 0.08);
+    --border-color-hover: rgba(255, 255, 255, 0.15);
+    --border-width: 1px;
+    --border-radius: 4px;
+    --border-radius-sm: 2px;
+    --border-radius-lg: 8px;
+    
+    /* Text */
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --text-disabled: rgba(255, 255, 255, 0.4);
+    --text-inverse: #000000;
+    
+    /* Status Colors */
+    --color-success: #30D158;
+    --color-warning: #FFD60A;
+    --color-error: #FF453A;
+    --color-info: #0A84FF;
+    
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 16px;
+    --spacing-xl: 24px;
+    --spacing-xxl: 32px;
+    
+    /* Typography */
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    --font-size-xs: 10px;
+    --font-size-sm: 12px;
+    --font-size-md: 14px;
+    --font-size-lg: 16px;
+    --font-size-xl: 18px;
+    --font-size-xxl: 24px;
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.5);
+    
+    /* Transitions */
+    --transition-fast: 100ms ease;
+    --transition-normal: 200ms ease;
+    --transition-slow: 300ms ease;
+    
+    /* Z-index layers */
+    --z-canvas: 1;
+    --z-overlay: 100;
+    --z-modal: 200;
+    --z-tooltip: 300;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+    --surface-bg: #F5F5F5;
+    --surface-elevated: #FFFFFF;
+    --surface-elevated-2: #FAFAFA;
+    --surface-hover: #E8E8E8;
+    --surface-active: #D0D0D0;
+    
+    --border-color: rgba(0, 0, 0, 0.08);
+    --border-color-hover: rgba(0, 0, 0, 0.15);
+    
+    --text-primary: #1C1C1E;
+    --text-secondary: rgba(28, 28, 30, 0.7);
+    --text-disabled: rgba(28, 28, 30, 0.4);
+    
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
