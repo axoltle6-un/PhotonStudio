@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photon Studio - Browser Image Editor</title>
+    <link rel="stylesheet" href="styles/tokens.css">
+    <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Top Menu Bar -->
+        <header class="menubar">
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">Photon Studio</span>
+            </div>
+            <nav class="menu-items">
+                <div class="menu-item" data-menu="file">File</div>
+                <div class="menu-item" data-menu="edit">Edit</div>
+                <div class="menu-item" data-menu="image">Image</div>
+                <div class="menu-item" data-menu="layer">Layer</div>
+                <div class="menu-item" data-menu="select">Select</div>
+                <div class="menu-item" data-menu="filter">Filter</div>
+                <div class="menu-item" data-menu="view">View</div>
+                <div class="menu-item" data-menu="help">Help</div>
+            </nav>
+            <div class="zoom-controls">
+                <button id="zoom-out">−</button>
+                <span id="zoom-level">100%</span>
+                <button id="zoom-in">+</button>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <div class="workspace">
+            <!-- Left Toolbar -->
+            <aside class="toolbar toolbar-left">
+                <div class="tool-group">
+                    <button class="tool-btn active" data-tool="move" title="Move (V)">
+                        <svg viewBox="0 0 24 24"><path d="M13 6v5h5V7l4 4-4 4v-4h-5v5l4 4-4 4v-5H8v5l-4-4 4-4v5h5v-5H8V7l-4 4 4 4v-5h5V6z"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="rect-select" title="Rectangular Select (M)">
+                        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2,2"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="lasso" title="Lasso (L)">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="magic-wand" title="Magic Wand (W)">
+                        <svg viewBox="0 0 24 24"><path d="M7.5 5.6L10 7 8.6 4.5 10 2 7.5 3.4 5 2l1.4 2.5L5 7zm12 9.8L17 14l1.4 2.5L17 19l2.5-1.4L22 19l-1.4-2.5L22 14z" fill="currentColor"/><line x1="2" y1="22" x2="22" y2="2" stroke="currentColor" stroke-width="2"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="crop" title="Crop (C)">
+                        <svg viewBox="0 0 24 24"><path d="M17 15h2V7c0-1.1-.9-2-2-2H9v2h8v8zM7 17V1H5v4H1v2h4v10c0 1.1.9 2 2 2h10v4h2v-4h4v-2H7z" fill="currentColor"/></svg>
+                    </button>
+                </div>
+                <div class="tool-group">
+                    <button class="tool-btn" data-tool="brush" title="Brush (B)">
+                        <svg viewBox="0 0 24 24"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37l-1.34-1.34a.996.996 0 00-1.41 0L9 12.25 11.75 15l8.96-8.96c.39-.39.39-1.02 0-1.41z" fill="currentColor"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="pencil" title="Pencil (N)">
+                        <svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" fill="currentColor"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="eraser" title="Eraser (E)">
+                        <svg viewBox="0 0 24 24"><path d="M15.14 3c-.51 0-1.02.2-1.41.59L2.59 14.73c-.78.77-.78 2.04 0 2.83L5.17 20.1c.39.39.9.59 1.41.59h8.83c.51 0 1.02-.2 1.41-.59l10.59-10.59c.78-.78.78-2.05 0-2.83l-2.59-2.59C24.36 3.2 23.85 3 23.34 3h-8.2zm-1.41 2.12l2.12 2.12-10.6 10.6-2.12-2.12L13.73 5.12z" fill="currentColor"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="gradient" title="Gradient (G)">
+                        <svg viewBox="0 0 24 24"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#000;stop-opacity:1" /><stop offset="100%" style="stop-color:#fff;stop-opacity:1" /></linearGradient></defs><rect x="2" y="6" width="20" height="12" fill="url(#grad1)" stroke="currentColor" stroke-width="1"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="paint-bucket" title="Paint Bucket (K)">
+                        <svg viewBox="0 0 24 24"><path d="M19 11.5s-2 2.17-2 3.5c0 1.1.9 2 2 2s2-.9 2-2c0-1.33-2-3.5-2-3.5zM5.21 10L10 5.21 14.79 10H5.21zM16.56 8.94L7.62 0 6.21 1.41l2.38 2.38-5.18 5.18C2.86 9.55 2.5 10.28 2.5 11v6c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-5.5c0-.89-.64-1.72-1.94-2.56z" fill="currentColor"/></svg>
+                    </button>
+                </div>
+                <div class="tool-group">
+                    <button class="tool-btn" data-tool="text" title="Text (T)">
+                        <svg viewBox="0 0 24 24"><path d="M5 4v3h5.5v12h3V7H19V4H5z" fill="currentColor"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="blur" title="Blur/Sharpen (R)">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="currentColor" opacity="0.5"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="dodge" title="Dodge/Burn (O)">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2a10 10 0 0110 10h-2a8 8 0 00-8-8V2z" fill="currentColor"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="clone" title="Clone Stamp (S)">
+                        <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="10" x2="14" y2="14" stroke="currentColor" stroke-width="2"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="healing" title="Healing Brush (J)">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                    </button>
+                </div>
+                <div class="tool-group">
+                    <button class="tool-btn" data-tool="eyedropper" title="Eyedropper (I)">
+                        <svg viewBox="0 0 24 24"><path d="M20.71 5.63l-2.34-2.34a1 1 0 00-1.41 0l-3.12 3.12-1.93-1.91-1.41 1.41 1.42 1.42L3 16.25V21h4.75l8.92-8.92 1.42 1.42 1.41-1.41-1.92-1.92 3.12-3.12a1 1 0 000-1.42zM6.92 19L5 17.08l8.06-8.06 1.92 1.92L6.92 19z" fill="currentColor"/></svg>
+                    </button>
+                    <button class="tool-btn" data-tool="hand" title="Hand (H)">
+                        <svg viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 00-2-2v0a2 2 0 00-2 2v0a2 2 0 00-2-2v0a2 2 0 00-2 2v5a2 2 0 00-2 2v6a6 6 0 006 6h2a6 6 0 006-6v-6a2 2 0 00-2-2z" fill="currentColor"/></svg>
+                    </button>
+                </div>
+                
+                <!-- Tool Options Panel -->
+                <div class="tool-options">
+                    <div class="option-row">
+                        <label>Size</label>
+                        <input type="range" id="brush-size" min="1" max="500" value="20">
+                        <span id="brush-size-value">20px</span>
+                    </div>
+                    <div class="option-row">
+                        <label>Opacity</label>
+                        <input type="range" id="brush-opacity" min="1" max="100" value="100">
+                        <span id="brush-opacity-value">100%</span>
+                    </div>
+                    <div class="option-row">
+                        <label>Hardness</label>
+                        <input type="range" id="brush-hardness" min="0" max="100" value="100">
+                        <span id="brush-hardness-value">100%</span>
+                    </div>
+                    <div class="option-row color-picker-row">
+                        <label>Foreground</label>
+                        <input type="color" id="fg-color" value="#000000">
+                    </div>
+                    <div class="option-row color-picker-row">
+                        <label>Background</label>
+                        <input type="color" id="bg-color" value="#ffffff">
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Canvas Area -->
+            <main class="canvas-area">
+                <div class="canvas-container" id="canvas-container">
+                    <canvas id="main-canvas"></canvas>
+                    <div class="canvas-overlay" id="canvas-overlay"></div>
+                </div>
+                <div class="canvas-info">
+                    <span id="canvas-dimensions">0 × 0 px</span>
+                    <span id="cursor-position">X: 0, Y: 0</span>
+                </div>
+            </main>
+
+            <!-- Right Panels -->
+            <aside class="toolbar toolbar-right">
+                <!-- Layers Panel -->
+                <div class="panel panel-layers">
+                    <div class="panel-header">
+                        <span>Layers</span>
+                        <div class="panel-actions">
+                            <button id="new-layer" title="New Layer">+</button>
+                            <button id="delete-layer" title="Delete Layer">🗑</button>
+                            <button id="duplicate-layer" title="Duplicate Layer">⧉</button>
+                        </div>
+                    </div>
+                    <div class="layer-controls">
+                        <div class="control-row">
+                            <label>Blend Mode</label>
+                            <select id="blend-mode">
+                                <option value="normal">Normal</option>
+                                <option value="multiply">Multiply</option>
+                                <option value="screen">Screen</option>
+                                <option value="overlay">Overlay</option>
+                                <option value="darken">Darken</option>
+                                <option value="lighten">Lighten</option>
+                                <option value="color-dodge">Color Dodge</option>
+                                <option value="color-burn">Color Burn</option>
+                                <option value="hard-light">Hard Light</option>
+                                <option value="soft-light">Soft Light</option>
+                                <option value="difference">Difference</option>
+                                <option value="exclusion">Exclusion</option>
+                            </select>
+                        </div>
+                        <div class="control-row">
+                            <label>Opacity</label>
+                            <input type="range" id="layer-opacity" min="0" max="100" value="100">
+                            <span id="layer-opacity-value">100%</span>
+                        </div>
+                    </div>
+                    <div class="layers-list" id="layers-list">
+                        <!-- Dynamic layer items will be inserted here -->
+                    </div>
+                </div>
+
+                <!-- History Panel -->
+                <div class="panel panel-history">
+                    <div class="panel-header">
+                        <span>History</span>
+                        <button id="clear-history" title="Clear History">🗑</button>
+                    </div>
+                    <div class="history-list" id="history-list">
+                        <!-- Dynamic history items will be inserted here -->
+                    </div>
+                </div>
+
+                <!-- Navigator Panel -->
+                <div class="panel panel-navigator">
+                    <div class="panel-header">
+                        <span>Navigator</span>
+                    </div>
+                    <div class="navigator-preview" id="navigator-preview">
+                        <canvas id="navigator-canvas"></canvas>
+                        <div class="navigator-viewport" id="navigator-viewport"></div>
+                    </div>
+                </div>
+
+                <!-- Info Panel -->
+                <div class="panel panel-info">
+                    <div class="panel-header">
+                        <span>Info</span>
+                    </div>
+                    <div class="info-content">
+                        <div class="info-row">
+                            <span class="info-label">RGB:</span>
+                            <span id="rgb-values">R: 0 G: 0 B: 0</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Hex:</span>
+                            <span id="hex-value">#000000</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">CMYK:</span>
+                            <span id="cmyk-values">C: 0% M: 0% Y: 0% K: 0%</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Document Size:</span>
+                            <span id="doc-size">0 MB</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Status Bar -->
+        <footer class="statusbar">
+            <span id="status-message">Ready</span>
+            <span id="memory-usage">Memory: 0 MB</span>
+            <span id="performance-stats">FPS: 60 | Latency: 0ms</span>
+        </footer>
+    </div>
+
+    <!-- Hidden file input for opening images -->
+    <input type="file" id="file-input" accept="image/*,.psd" multiple style="display: none;">
+    
+    <!-- Scripts -->
+    <script type="module" src="src/utils.js"></script>
+    <script type="module" src="src/image-processor.js"></script>
+    <script type="module" src="src/tools.js"></script>
+    <script type="module" src="src/layers.js"></script>
+    <script type="module" src="src/history.js"></script>
+    <script type="module" src="src/filters.js"></script>
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
