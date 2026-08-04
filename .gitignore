@@ -1,0 +1,20 @@
+```gitignore
+# Compiled and build artifacts
+*.css.map
+*.js.map
+*.min.css
+*.min.js
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Environment
+.env
+.env.local
+.env.*
+```

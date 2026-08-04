@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photon Studio — Every pixel. No subscription.</title>
+    <meta name="description" content="A free, offline, Photoshop-class image editor for Windows 10. No AI. No account. No cloud.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">Photon Studio</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#comparison">Comparison</a></li>
+                <li><a href="#download">Download</a></li>
+                <li><a href="#docs">Docs</a></li>
+            </ul>
+            <a href="#download" class="btn btn-primary">Download Free</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Every pixel.<br>No subscription.</h1>
+                <p class="hero-subtitle">A free, offline, Photoshop-class raster and vector image editor for Windows 10. Professional-grade tools without the monthly fee.</p>
+                <div class="hero-cta">
+                    <a href="#download" class="btn btn-primary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                        Download for Windows
+                    </a>
+                    <a href="#features" class="btn btn-secondary btn-large">Explore Features</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">≤60MB</span>
+                        <span class="stat-label">Installer Size</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">≤2s</span>
+                        <span class="stat-label">Cold Start</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">≤8ms</span>
+                        <span class="stat-label">Brush Latency</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Offline</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="app-window">
+                    <div class="window-header">
+                        <div class="window-controls">
+                            <span class="control close"></span>
+                            <span class="control minimize"></span>
+                            <span class="control maximize"></span>
+                        </div>
+                        <span class="window-title">Photon Studio — Untitled.photon</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="mock-toolbar">
+                            <div class="mock-tool active"></div>
+                            <div class="mock-tool"></div>
+                            <div class="mock-tool"></div>
+                            <div class="mock-tool"></div>
+                            <div class="mock-tool"></div>
+                            <div class="mock-tool"></div>
+                            <div class="mock-tool"></div>
+                            <div class="mock-tool"></div>
+                        </div>
+                        <div class="mock-canvas">
+                            <div class="mock-gradient"></div>
+                            <div class="mock-selection"></div>
+                        </div>
+                        <div class="mock-panels">
+                            <div class="mock-panel-layers">
+                                <div class="panel-header">Layers</div>
+                                <div class="layer-item active">
+                                    <div class="layer-preview"></div>
+                                    <span>Background</span>
+                                </div>
+                                <div class="layer-item">
+                                    <div class="layer-preview"></div>
+                                    <span>Layer 1</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Professional Tools,<br>Zero Compromise</h2>
+                <p>Everything you need for professional image editing, retouching, and design work.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <h3>Layer System</h3>
+                    <p>Unlimited layers with blend modes, opacity controls, layer masks, and adjustment layers. Non-destructive editing by default.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Advanced Selections</h3>
+                    <p>Marquee, lasso, magic wand, quick selection, and pen tool. Refine Edge with classical algorithms like GrabCut.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                            <path d="M2 2l7.586 7.586"/>
+                            <circle cx="11" cy="11" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>Brush Engine</h3>
+                    <p>Customizable brushes with pressure sensitivity, shape dynamics, scattering, and texture. ≤8ms latency guarantee.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 3a9 9 0 1 0 9 9"/>
+                            <path d="M12 3v9h9"/>
+                        </svg>
+                    </div>
+                    <h3>Adjustment Layers</h3>
+                    <p>Curves, Levels, Hue/Saturation, Color Balance, and more. All adjustments are non-destructive and re-editable.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Vector Tools</h3>
+                    <p>Pen tool, shape layers, path operations, and bezier curves. Export to SVG or rasterize on demand.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <h3>Filters & Effects</h3>
+                    <p>Gaussian Blur, Sharpen, Noise, Distort, Liquify, and Smart Filters. All GPU-accelerated for real-time preview.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3>PSD Compatibility</h3>
+                    <p>Open and save Photoshop PSD files with full layer fidelity. Work seamlessly with existing projects.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Color Management</h3>
+                    <p>ICC profile support, soft proofing, gamut warnings, and histogram. Professional color workflows supported.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Photon Studio?</h2>
+                <p>Compare features across popular image editors.</p>
+            </div>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th class="photon-col">Photon Studio</th>
+                            <th>Photoshop</th>
+                            <th>GIMP</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Price</td>
+                            <td class="photon-col"><strong>Free</strong></td>
+                            <td>$22.99/month</td>
+                            <td>Free</td>
+                        </tr>
+                        <tr>
+                            <td>Offline Use</td>
+                            <td class="photon-col"><strong>✓ 100% Offline</strong></td>
+                            <td>Requires Adobe login</td>
+                            <td>✓ Offline</td>
+                        </tr>
+                        <tr>
+                            <td>Installer Size</td>
+                            <td class="photon-col"><strong>≤60 MB</strong></td>
+                            <td>~3 GB</td>
+                            <td>~200 MB</td>
+                        </tr>
+                        <tr>
+                            <td>Startup Time</td>
+                            <td class="photon-col"><strong>≤2 seconds</strong></td>
+                            <td>10-30 seconds</td>
+                            <td>3-5 seconds</td>
+                        </tr>
+                        <tr>
+                            <td>RAM Usage (idle)</td>
+                            <td class="photon-col"><strong>≤250 MB</strong></td>
+                            <td>~1.5 GB</td>
+                            <td>~400 MB</td>
+                        </tr>
+                        <tr>
+                            <td>AI/ML Features</td>
+                            <td class="photon-col"><strong>None (Classical only)</strong></td>
+                            <td>Generative Fill, Neural Filters</td>
+                            <td>Limited plugins</td>
+                        </tr>
+                        <tr>
+                            <td>PSD Support</td>
+                            <td class="photon-col"><strong>Full Read/Write</strong></td>
+                            <td>Native</td>
+                            <td>Limited</td>
+                        </tr>
+                        <tr>
+                            <td>Non-Destructive Editing</td>
+                            <td class="photon-col"><strong>✓ Full Support</strong></td>
+                            <td>✓ Full Support</td>
+                            <td>Partial</td>
+                        </tr>
+                        <tr>
+                            <td>GPU Acceleration</td>
+                            <td class="photon-col"><strong>✓ wgpu/DX12</strong></td>
+                            <td>✓ CUDA/Metal</td>
+                            <td>Partial OpenCL</td>
+                        </tr>
+                        <tr>
+                            <td>Telemetry</td>
+                            <td class="photon-col"><strong>None</strong></td>
+                            <td>Yes</td>
+                            <td>Optional</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- No AI Section -->
+    <section class="no-ai">
+        <div class="container">
+            <div class="no-ai-content">
+                <h2>Classical Algorithms, Not Neural Networks</h2>
+                <p>Photon Studio uses deterministic, mathematically-proven algorithms instead of AI/ML. This means:</p>
+                <ul class="no-ai-list">
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <div>
+                            <strong>Predictable Results</strong>
+                            <p>The same input always produces the same output. No randomness, no surprises.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <div>
+                            <strong>Privacy First</strong>
+                            <p>No data leaves your computer. Ever. Works completely offline.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <div>
+                            <strong>Lower Resource Usage</strong>
+                            <p>No GPU-hungry neural networks. Runs smoothly on modest hardware.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <div>
+                            <strong>Professional Control</strong>
+                            <p>Every parameter is exposed and adjustable. You're in complete control.</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="algorithms-grid">
+                    <div class="algorithm-card">
+                        <h4>PatchMatch</h4>
+                        <p>Fast image inpainting and completion without neural networks.</p>
+                    </div>
+                    <div class="algorithm-card">
+                        <h4>GrabCut</h4>
+                        <p>Graph-based foreground extraction for precise selections.</p>
+                    </div>
+                    <div class="algorithm-card">
+                        <h4>Poisson Blending</h4>
+                        <p>Seamless cloning and image stitching with gradient-domain processing.</p>
+                    </div>
+                    <div class="algorithm-card">
+                        <h4>Guided Filter</h4>
+                        <p>Edge-preserving smoothing faster than bilateral filters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <div class="download-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Download Photon Studio for free. No account required. No strings attached.</p>
+                <div class="download-options">
+                    <div class="download-card primary">
+                        <h3>Windows Installer</h3>
+                        <p class="version">Version 0.1.0 • Windows 10 x64 (build 19041+)</p>
+                        <ul class="download-features">
+                            <li>NSIS installer (.exe)</li>
+                            <li>Auto-updates included</li>
+                            <li>Start menu integration</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-large download-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                            </svg>
+                            Download Installer (~60 MB)
+                        </a>
+                    </div>
+                    <div class="download-card">
+                        <h3>Portable Version</h3>
+                        <p class="version">Version 0.1.0 • Windows 10 x64</p>
+                        <ul class="download-features">
+                            <li>Single executable (.exe)</li>
+                            <li>No installation needed</li>
+                            <li>Run from USB drive</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary btn-large download-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                            </svg>
+                            Download Portable (~55 MB)
+                        </a>
+                    </div>
+                </div>
+                <p class="download-note">
+                    <strong>Note:</strong> Photon Studio is in active development. 
+                    <a href="#">Check the changelog</a> for the latest updates and known issues.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon"></div>
+                        <span class="logo-text">Photon Studio</span>
+                    </a>
+                    <p>Every pixel. No subscription.</p>
+                    <p class="footer-disclaimer">Photon Studio is not affiliated with, endorsed by, or sponsored by Adobe Inc. "Photoshop" is a trademark of Adobe Inc., used here only for factual comparison.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#download">Download</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Keyboard Shortcuts</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">License (MIT)</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Attributions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Photon Studio. Released under the MIT License.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-6.24 0-1.38.495-2.52 1.305-3.42-.135-.315-.57-1.68.12-3.495 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.69 1.815.255 3.18.12 3.495.81.9 1.305 2.04 1.305 3.42 0 4.92-2.805 5.94-5.475 6.24.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
